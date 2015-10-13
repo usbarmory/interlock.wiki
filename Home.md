@@ -1,0 +1,23 @@
+Welcome to the INTERLOCK wiki!
+
+The INTERLOCK application is a file encryption front-end developed, but not limited to, usage with the [USB armory](https://inversepath.com/usbarmory).
+
+The goal of the package is to expose a web-based file manager for an encrypted partition running on the device hosting the JSON application server (i.e. USB armory).
+
+The file manager allows uploading/downloading of files to/from the encrypted partition, as well as additional symmetric/asymmetric cryptographic operations on the individual files.
+
+## Documentation
+
+The official documentation is included in the [README](https://github.com/inversepath/interlock/blob/master/README.md) file of the project repository.
+
+## Tips & Tricks
+
+### Linux: Trusting INTERLOCK TLS certificates in your browser
+
+1. Obtain the certificate file in PEM format either directly from your INTERLOCK installation, by exporting it from your browser (and convering its format if necessary) or using openssl 's_client' helper.
+
+2. Import the certificate in your browser and mark it as trusted (example assumes INTERLOCK installation reachable on address "10.0.0.1"):
+
+```
+certutil -d sql:$HOME/.pki/nssdb -A -t CP,,C -n "10.0.0.1" -i cert.pem
+```
