@@ -12,9 +12,12 @@ The official documentation is included in the [README](https://github.com/invers
 
 ## Embedded INTERLOCK distribution for the USB armory
 
-A set of [Buildroot customizations](https://github.com/inversepath/usbarmory/tree/master/software/buildroot) allows cross-compilation of a minimal embedded Linux environment for the USB armory with INTERLOCK support.
+A set of Buildroot customizations allows cross-compilation of a minimal embedded Linux environment for the USB armory with INTERLOCK support.
 
 Once installed on a microSD card for the USB armory, the Buildroot image allows quick and easy access to the INTERLOCK web application, exposing advanced interaction with an encrypted storage.
+
+* [Buildroot environment and documentation](https://github.com/inversepath/usbarmory/tree/master/software/buildroot)
+* [Binary releases](https://github.com/inversepath/interlock/releases)
 
 ## Tips & Tricks
 
