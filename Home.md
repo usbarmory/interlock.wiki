@@ -30,3 +30,22 @@ Once installed on a microSD card for the USB armory, the Buildroot image allows 
 ```
 certutil -d sql:$HOME/.pki/nssdb -A -t CP,,C -n "10.0.0.1" -i cert.pem
 ```
+
+### Example systemd unit configuration
+
+```
+[Unit]
+Description=INTERLOCK file encryption front-end
+Documentation=https://github.com/inversepath/interlock/blob/master/README.md
+Requires=network.target
+After=network.target
+
+[Service]
+ExecStart=/usr/local/sbin/interlock -c /etc/interlock/interlock.conf
+User=interlock
+Group=interlock
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target
+```
