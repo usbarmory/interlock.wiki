@@ -33,6 +33,8 @@ certutil -d sql:$HOME/.pki/nssdb -A -t CP,,C -n "10.0.0.1" -i cert.pem
 
 ### Example systemd unit configuration
 
+The pre-execution of the setcap command allows INTERLOCK configurations that bind privileged port 443.
+
 ```
 [Unit]
 Description=INTERLOCK file encryption front-end
@@ -41,6 +43,8 @@ Requires=network.target
 After=network.target
 
 [Service]
+PermissionsStartOnly=true
+ExecStartPre=/sbin/setcap 'cap_net_bind_service=+ep' /usr/local/sbin/interlock
 ExecStart=/usr/local/sbin/interlock -c /etc/interlock/interlock.conf
 User=interlock
 Group=interlock
