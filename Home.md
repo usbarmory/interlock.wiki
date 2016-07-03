@@ -53,3 +53,11 @@ PrivateTmp=yes
 [Install]
 WantedBy=multi-user.target
 ```
+
+### SCCv2 driver character device permissions
+
+The ```/dev/scc2_aes``` character device, exposed by the Security Controller (SCCv2) [mxc-scc2 driver](https://github.com/inversepath/mxc-scc2), can be granted access to INTERLOCK (assuming execution by ```interlock``` user) with the following udev rule:
+
+```
+KERNEL=="scc2_aes", SUBSYSTEM=="crypto", MODE="0600", OWNER="interlock"
+```
