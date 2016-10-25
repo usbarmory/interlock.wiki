@@ -10,6 +10,10 @@ The file manager allows uploading/downloading of files to/from the encrypted par
 
 The official documentation is included in the [README](https://github.com/inversepath/interlock/blob/master/README.md) file of the project repository.
 
+## Contributed tutorials
+
+* Andrea Covello of [scip AG](https://www.scip.ch/en/?) published two excellent tutorials on setting up INTERLOCK on the USB armory: [part 1](https://www.scip.ch/en/?labs.20160811), [part 2](https://www.scip.ch/en/?labs.20160922)
+
 ## Embedded INTERLOCK distribution for the USB armory
 
 A set of Buildroot customizations allows cross-compilation of a minimal embedded Linux environment for the USB armory with INTERLOCK support.
