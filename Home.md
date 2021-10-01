@@ -14,13 +14,8 @@ The official documentation is included in the [README](https://github.com/f-secu
 
 * Andrea Covello of [scip AG](https://www.scip.ch/en/?) published two excellent tutorials on setting up INTERLOCK on the USB armory: [part 1](https://www.scip.ch/en/?labs.20160811), [part 2](https://www.scip.ch/en/?labs.20160922)
 
-## Embedded INTERLOCK distribution for the USB armory
+## Releases
 
-A set of Buildroot customizations allows cross-compilation of a minimal embedded Linux environment for the USB armory with INTERLOCK support.
-
-Once installed on a microSD card for the USB armory, the Buildroot image allows quick and easy access to the INTERLOCK web application, exposing advanced interaction with an encrypted storage.
-
-* [Buildroot environment and documentation](https://github.com/f-secure-foundry/usbarmory/tree/master/software/buildroot)
 * [Binary releases](https://github.com/f-secure-foundry/interlock/releases)
 
 ## Tips & Tricks
