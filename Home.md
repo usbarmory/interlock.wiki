@@ -1,6 +1,6 @@
 Welcome to the INTERLOCK wiki!
 
-The INTERLOCK application is a file encryption front-end developed, but not limited to, usage with the [USB armory](https://github.com/f-secure-foundry/usbarmory).
+The INTERLOCK application is a file encryption front-end developed, but not limited to, usage with the [USB armory](https://github.com/usbarmory/usbarmory).
 
 The goal of the package is to expose a web-based file manager for an encrypted partition running on the device hosting the JSON application server (i.e. USB armory).
 
@@ -8,7 +8,7 @@ The file manager allows uploading/downloading of files to/from the encrypted par
 
 ## Documentation
 
-The official documentation is included in the [README](https://github.com/f-secure-foundry/interlock/blob/master/README.md) file of the project repository.
+The official documentation is included in the [README](https://github.com/usbarmory/interlock/blob/master/README.md) file of the project repository.
 
 ## Contributed tutorials
 
@@ -16,7 +16,7 @@ The official documentation is included in the [README](https://github.com/f-secu
 
 ## Releases
 
-* [Binary releases](https://github.com/f-secure-foundry/interlock/releases)
+* [Binary releases](https://github.com/usbarmory/interlock/releases)
 
 ## Tips & Tricks
 
@@ -37,7 +37,7 @@ The pre-execution of the setcap command allows INTERLOCK configurations that bin
 ```
 [Unit]
 Description=INTERLOCK file encryption front-end
-Documentation=https://github.com/f-secure-foundry/interlock/blob/master/README.md
+Documentation=https://github.com/usbarmory/interlock/blob/master/README.md
 Requires=network.target
 After=network.target
 
@@ -55,7 +55,7 @@ WantedBy=multi-user.target
 
 ### SCCv2 driver character device permissions
 
-The ```/dev/scc2_aes``` character device, exposed by the Security Controller (SCCv2) [mxc-scc2 driver](https://github.com/f-secure-foundry/mxc-scc2), can be granted access to INTERLOCK (assuming execution by ```interlock``` user) with the following udev rule:
+The ```/dev/scc2_aes``` character device, exposed by the Security Controller (SCCv2) [mxc-scc2 driver](https://github.com/usbarmory/mxc-scc2), can be granted access to INTERLOCK (assuming execution by ```interlock``` user) with the following udev rule:
 
 ```
 KERNEL=="scc2_aes", SUBSYSTEM=="crypto", MODE="0600", OWNER="interlock"
